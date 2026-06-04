@@ -18,6 +18,10 @@
 
 # Pi Agent Harness Mono Repo
 
+> **Note / 说明:** This repository is a personal fork based on the [pi](https://pi.dev) agent harness created by Mario Zechner ([earendil-works](https://github.com/earendil-works)), maintained by [@myshawnx](https://github.com/myshawnx) for further development and experimentation. The original work is MIT-licensed; see [LICENSE](LICENSE) for full attribution.
+>
+> 本仓库基于 Mario Zechner 的 [pi](https://pi.dev) agent harness 二次开发，由 [@myshawnx](https://github.com/myshawnx) 维护与扩展。原项目采用 MIT 许可证，原作者版权声明完整保留，详见 [LICENSE](LICENSE)。
+
 This is the home of the pi agent harness project including our self extensible coding agent.
 
 * **[@earendil-works/pi-coding-agent](packages/coding-agent)**: Interactive coding agent CLI
